@@ -1,0 +1,7 @@
+2026-11-27 13:40:20,616 - Scheduled job started
+2026-11-27 13:40:20,808 - Failed to read input data: name 'sqlite3' is not defined
+2026-11-27 13:51:38,558 - Scheduled job started
+2026-11-27 13:51:38,634 - Input data read successfully
+2026-11-27 13:51:39,351 - Features generated successfully
+2026-11-27 13:51:39,611 - Model run successfully
+2026-11-27 13:51:39,615 - Scheduled job completed
